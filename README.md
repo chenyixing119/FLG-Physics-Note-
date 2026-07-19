@@ -36,3 +36,7 @@ Currently, mainstream science offers fragmented explanations for nine physical p
 文章提出了关键观测点，例如：北斗 GEO 卫星钟差的相关性随经度递减的规律。
 The paper proposes key observational points, such as the pattern where the correlation of BeiDou GEO satellite clock errors decreases with longitude.
 
+## 📥 文档下载 / Downloads
+
+- [📄 中文版笔记 (Chinese Version)](./FLG_中文版.pdf)
+- [📄 English Version Notes](./FLG_English.pdf)
